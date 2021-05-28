@@ -1,5 +1,7 @@
 # ADAssetSelectOptions
 
+Options to control the asset select condition and ui.
+
 ``` swift
 public struct ADAssetSelectOptions: OptionSet 
 ```

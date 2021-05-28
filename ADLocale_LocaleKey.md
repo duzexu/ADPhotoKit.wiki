@@ -1,5 +1,7 @@
 # ADLocale.LocaleKey
 
+Key for localizable.
+
 ``` swift
 public enum LocaleKey: String 
 ```
@@ -442,6 +444,8 @@ case textStickerRemoveTips
 ## Properties
 
 ### `localeTextValue`
+
+Return key's localizable text.
 
 ``` swift
 public var localeTextValue: String 

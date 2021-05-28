@@ -1,8 +1,11 @@
 # Types
 
-  - [ADAlbumListDataSource](./ADAlbumListDataSource)
-  - [ADAssetListDataSource](./ADAssetListDataSource)
-  - [ADLocale](./ADLocale)
+  - [ADAlbumListDataSource](./ADAlbumListDataSource):
+    The data source of album controller. It get albums you request and reload the associate reloadable view when album changed.
+  - [ADAssetListDataSource](./ADAssetListDataSource):
+    The data source of asset controller. It get assets you request and reload the associate reloadable view when assets changed.
+  - [ADLocale](./ADLocale):
+    Class for language localizable.
   - [ADPhotoKitConfiguration](./ADPhotoKitConfiguration)
   - [ADPhotoManager](./ADPhotoManager)
   - [ADAlbumModel](./ADAlbumModel)
@@ -24,7 +27,8 @@
   - [ADCameraCell.Key](./ADCameraCell_Key)
   - [ADThumbnailListCell](./ADThumbnailListCell)
   - [ADThumbnailListCell.Key](./ADThumbnailListCell_Key)
-  - [ADLocale.LocaleKey](./ADLocale_LocaleKey)
+  - [ADLocale.LocaleKey](./ADLocale_LocaleKey):
+    Key for localizable.
   - [ADPhotoManager.AssetResultType](./ADPhotoManager_AssetResultType)
   - [ADAlbumType](./ADAlbumType)
   - [ADAssetModel.MediaType](./ADAssetModel_MediaType)
@@ -38,8 +42,10 @@
   - [ADThumbnailListCell.Appearance](./ADThumbnailListCell_Appearance)
   - [ADProgressHUD.HUDStyle](./ADProgressHUD_HUDStyle)
   - [ADPhotoKitConfiguration.ThumbnailControllerLayout](./ADPhotoKitConfiguration_ThumbnailControllerLayout)
-  - [ADAlbumSelectOptions](./ADAlbumSelectOptions)
-  - [ADAssetSelectOptions](./ADAssetSelectOptions)
+  - [ADAlbumSelectOptions](./ADAlbumSelectOptions):
+    Options to set the album type and order.
+  - [ADAssetSelectOptions](./ADAssetSelectOptions):
+    Options to control the asset select condition and ui.
   - [ADAssetBrowserOptions](./ADAssetBrowserOptions)
   - [ADThumbnailParams](./ADThumbnailParams)
 

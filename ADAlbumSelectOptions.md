@@ -1,5 +1,7 @@
 # ADAlbumSelectOptions
 
+Options to set the album type and order.
+
 ``` swift
 public struct ADAlbumSelectOptions: OptionSet 
 ```

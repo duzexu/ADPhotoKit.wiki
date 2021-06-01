@@ -1,5 +1,7 @@
 # ADPhotoKitConfig
 
+Parsing the input config to `ADPhotoKitConfig` and pass through the internal methods.
+
 ``` swift
 public class ADPhotoKitConfig 
 ```

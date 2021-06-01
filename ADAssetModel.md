@@ -1,5 +1,7 @@
 # ADAssetModel
 
+Model contain asset info.
+
 ``` swift
 public class ADAssetModel: Equatable 
 ```
@@ -12,13 +14,21 @@ public class ADAssetModel: Equatable
 
 ### `init(asset:)`
 
+Create asset info model.
+
 ``` swift
 public init(asset: PHAsset) 
 ```
 
+#### Parameters
+
+  - asset: Asset to bind.
+
 ## Properties
 
 ### `identifier`
+
+An identifier which persistently identifies the object on a given device.
 
 ``` swift
 public let identifier: String
@@ -26,17 +36,23 @@ public let identifier: String
 
 ### `asset`
 
+Asset associte with model.
+
 ``` swift
 public let asset: PHAsset
 ```
 
 ### `type`
 
+Media type of asset.
+
 ``` swift
 public var type: MediaType = .unknown
 ```
 
 ### `selectStatus`
+
+Asset's select status.
 
 ``` swift
 public var selectStatus: ADThumbnailSelectStatus 

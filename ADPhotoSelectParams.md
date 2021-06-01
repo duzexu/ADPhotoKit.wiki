@@ -1,5 +1,7 @@
 # ADPhotoSelectParams
 
+Params to control the asset select condition.
+
 ``` swift
 public enum ADPhotoSelectParams: Hashable, Equatable 
 ```

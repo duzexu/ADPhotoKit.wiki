@@ -1,5 +1,7 @@
 # ADSelectAssetModel
 
+Warp of select asset.
+
 ``` swift
 public class ADSelectAssetModel: Equatable 
 ```
@@ -12,13 +14,21 @@ public class ADSelectAssetModel: Equatable
 
 ### `init(asset:)`
 
+Create warp model with asset.
+
 ``` swift
 public init(asset: PHAsset) 
 ```
 
+#### Parameters
+
+  - asset: Asset to warp.
+
 ## Properties
 
 ### `identifier`
+
+PHAsset's identifier.
 
 ``` swift
 public let identifier: String
@@ -26,11 +36,15 @@ public let identifier: String
 
 ### `asset`
 
+Asset warp by model.
+
 ``` swift
 public let asset: PHAsset
 ```
 
 ### `index`
+
+Index of asset in select array.
 
 ``` swift
 public var index: Int?

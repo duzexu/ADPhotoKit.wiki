@@ -1,5 +1,7 @@
 # ADImageBrowserCellConfigurable
 
+Use to define browser controller's image collection view cell.
+
 ``` swift
 public protocol ADImageBrowserCellConfigurable: ADBrowserCellConfigurable 
 ```
@@ -12,6 +14,12 @@ public protocol ADImageBrowserCellConfigurable: ADBrowserCellConfigurable
 
 ### configure(with:​)
 
+Config cell with image browser source.
+
 ``` swift
 func configure(with source: ADImageSource)
 ```
+
+#### Parameters
+
+  - source: Image browser info.

@@ -1,5 +1,7 @@
 # ADThumbnailSelectStatus
 
+Represent thumbnail cell's select status.
+
 ``` swift
 public enum ADThumbnailSelectStatus 
 ```
@@ -8,15 +10,19 @@ public enum ADThumbnailSelectStatus
 
 ### `select`
 
-可选 如果有index是已选择
+Cell can be selet.
 
 ``` swift
 case select(index: Int?)
 ```
 
+#### Parameters
+
+  - index: If not nil, the cell is seleted and the value is select index.
+
 ### `deselect`
 
-不可选
+Cell can not be selet.
 
 ``` swift
 case deselect
@@ -26,11 +32,15 @@ case deselect
 
 ### `isSelect`
 
+Return cell is select or not.
+
 ``` swift
 public var isSelect: Bool 
 ```
 
 ### `isEnable`
+
+Return cell is selectable or not.
 
 ``` swift
 public var isEnable: Bool 

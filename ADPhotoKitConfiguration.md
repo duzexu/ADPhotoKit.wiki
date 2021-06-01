@@ -1,5 +1,7 @@
 # ADPhotoKitConfiguration
 
+Class to modify ADPhotoKit's configuration.
+
 ``` swift
 public class ADPhotoKitConfiguration 
 ```
@@ -7,6 +9,9 @@ public class ADPhotoKitConfiguration
 ## Properties
 
 ### `` `default` ``
+
+Represents a shared configuration used across ADPhotoKit.
+Use this instance for modify configuration.
 
 ``` swift
 public static var `default` 
@@ -22,7 +27,7 @@ public var locale: Locale?
 
 ### `customLocaleValue`
 
-You can custom display text for diffent language on yourself.
+You can custom display text for diffent language on yourself. Default is nil.
 
 ``` swift
 public var customLocaleValue: [Locale:[ADLocale.LocaleKey: String]]?
@@ -42,7 +47,7 @@ public var customAlbumOrders: [ADAlbumType]?
 <dt><code>Module_UI</code></dt>
 <dd>
 
-You can custom image Bundle by this property or simple replace image in `ADPhotoKitUI.bundle`
+You can custom image Bundle by this property or simple replace image in `ADPhotoKitUI.bundle`. Default is `ADPhotoKitUI.bundle`.
 
 ``` swift
 public var customUIBundle: Bundle?
@@ -72,7 +77,7 @@ public var statusBarStyle: UIStatusBarStyle?
 <dt><code>Module_UI</code></dt>
 <dd>
 
-hud
+Bolck to generate `ProgressHUD`. Default to use hud in framework.
 
 ``` swift
 public var customProgressHUDBlock: (() -> ADProgressHUDable)?
@@ -87,7 +92,7 @@ public var customProgressHUDBlock: (() -> ADProgressHUDable)?
 <dt><code>Module_UI</code></dt>
 <dd>
 
-progress
+Bolck to generate `ProgressView`. Default to use view in framework.
 
 ``` swift
 public var customProgressBlock: (() -> ADProgressableable)?
@@ -102,7 +107,7 @@ public var customProgressBlock: (() -> ADProgressableable)?
 <dt><code>Module_UI</code></dt>
 <dd>
 
-fetch image timeout
+Timeout for request images from select assets. Defaults is 20.
 
 ``` swift
 public var fetchTimeout: TimeInterval = 20
@@ -117,7 +122,7 @@ public var fetchTimeout: TimeInterval = 20
 <dt><code>Module_UI</code></dt>
 <dd>
 
-album
+Block to config `ADAlbumListController`.
 
 ``` swift
 public var customAlbumListControllerBlock: ((ADAlbumListController) -> Void)?
@@ -132,6 +137,8 @@ public var customAlbumListControllerBlock: ((ADAlbumListController) -> Void)?
 <dt><code>Module_UI</code></dt>
 <dd>
 
+Bolck to generate `AlbumListNavBar`. Default to use `ADAlbumListNavBarView`.
+
 ``` swift
 public var customAlbumListNavBarBlock: (() -> ADAlbumListNavBarable)?
 ```
@@ -144,6 +151,8 @@ public var customAlbumListNavBarBlock: (() -> ADAlbumListNavBarable)?
 <dl>
 <dt><code>Module_UI</code></dt>
 <dd>
+
+Bolck to regist cells used in albumlist controller.
 
 ``` swift
 public var customAlbumListCellRegistor: ((UITableView) -> Void)?
@@ -158,9 +167,13 @@ public var customAlbumListCellRegistor: ((UITableView) -> Void)?
 <dt><code>Module_UI</code></dt>
 <dd>
 
+Bolck to return custom album list cell.
+
 ``` swift
 public var customAlbumListCellBlock: ((UITableView, IndexPath) -> ADAlbumListCellable)?
 ```
+
+> 
 
 </dd>
 </dl>
@@ -186,7 +199,7 @@ public var autoScrollMaxSpeed: CGFloat = 600
 <dt><code>Module_UI</code></dt>
 <dd>
 
-thumbnail layout
+Control thumbnail controller collection appearance.
 
 ``` swift
 public var thumbnailLayout 
@@ -201,6 +214,8 @@ public var thumbnailLayout
 <dt><code>Module_UI</code></dt>
 <dd>
 
+Block to config `ADThumbnailViewController`.
+
 ``` swift
 public var customThumbnailControllerBlock: ((ADThumbnailViewController) -> Void)?
 ```
@@ -213,6 +228,9 @@ public var customThumbnailControllerBlock: ((ADThumbnailViewController) -> Void)
 <dl>
 <dt><code>Module_UI</code></dt>
 <dd>
+
+Bolck to generate `ThumbnailNavBar`. Default to use `ADThumbnailNavBarView`.
+The parameter `ADPickerStyle` is the style of bar.
 
 ``` swift
 public var customThumbnailNavBarBlock: ((ADPickerStyle) -> ADThumbnailNavBarable)?
@@ -227,6 +245,9 @@ public var customThumbnailNavBarBlock: ((ADPickerStyle) -> ADThumbnailNavBarable
 <dt><code>Module_UI</code></dt>
 <dd>
 
+Bolck to generate `ThumbnailToolBar`. Default to use `ADThumbnailToolBarView`.
+The parameter `ADPhotoKitConfig` is the config pass through.
+
 ``` swift
 public var customThumbnailToolBarBlock: ((ADPhotoKitConfig) -> ADThumbnailToolBarable)?
 ```
@@ -239,6 +260,8 @@ public var customThumbnailToolBarBlock: ((ADPhotoKitConfig) -> ADThumbnailToolBa
 <dl>
 <dt><code>Module_UI</code></dt>
 <dd>
+
+Bolck to regist cells used in thumbnail controller.
 
 ``` swift
 public var customThumbnailCellRegistor: ((UICollectionView) -> Void)?
@@ -253,9 +276,13 @@ public var customThumbnailCellRegistor: ((UICollectionView) -> Void)?
 <dt><code>Module_UI</code></dt>
 <dd>
 
+Bolck to return custom thumbnail collection cell.
+
 ``` swift
 public var customThumbnailCellBlock: ((UICollectionView, IndexPath) -> ADThumbnailCellable)?
 ```
+
+> 
 
 </dd>
 </dl>
@@ -266,7 +293,7 @@ public var customThumbnailCellBlock: ((UICollectionView, IndexPath) -> ADThumbna
 <dt><code>Module_UI</code></dt>
 <dd>
 
-browser layout
+Space between browser controller item.
 
 ``` swift
 public var browseItemSpacing: CGFloat = 40
@@ -281,6 +308,8 @@ public var browseItemSpacing: CGFloat = 40
 <dt><code>Module_UI</code></dt>
 <dd>
 
+Block to config `ADAssetBrowserController`.
+
 ``` swift
 public var customBrowserControllerBlock: ((ADAssetBrowserController) -> Void)?
 ```
@@ -293,6 +322,9 @@ public var customBrowserControllerBlock: ((ADAssetBrowserController) -> Void)?
 <dl>
 <dt><code>Module_UI</code></dt>
 <dd>
+
+Bolck to generate `BrowserNavBar`. Default to use `ADBrowserNavBarView`.
+The parameter `ADAssetBrowserDataSource` is the datasource of browser controller.
 
 ``` swift
 public var customBrowserNavBarBlock: ((ADAssetBrowserDataSource) -> ADBrowserNavBarable)?
@@ -307,6 +339,9 @@ public var customBrowserNavBarBlock: ((ADAssetBrowserDataSource) -> ADBrowserNav
 <dt><code>Module_UI</code></dt>
 <dd>
 
+Bolck to generate `BrowserToolBar`. Default to use `ADBrowserToolBarView`.
+The parameter `ADAssetBrowserDataSource` is the datasource of browser controller.
+
 ``` swift
 public var customBrowserToolBarBlock: ((ADAssetBrowserDataSource) -> ADBrowserToolBarable)?
 ```
@@ -319,6 +354,8 @@ public var customBrowserToolBarBlock: ((ADAssetBrowserDataSource) -> ADBrowserTo
 <dl>
 <dt><code>Module_UI</code></dt>
 <dd>
+
+Bolck to regist cells used in browser controller.
 
 ``` swift
 public var customBrowserCellRegistor: ((UICollectionView) -> Void)?
@@ -333,9 +370,14 @@ public var customBrowserCellRegistor: ((UICollectionView) -> Void)?
 <dt><code>Module_UI</code></dt>
 <dd>
 
+Bolck to return custom browser collection cell.
+The parameter `ADAsset` is the asset to browser.
+
 ``` swift
 public var customBrowserCellBlock: ((UICollectionView, IndexPath, ADAsset) -> ADBrowserCellable)?
 ```
+
+> 
 
 </dd>
 </dl>

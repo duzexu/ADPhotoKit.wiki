@@ -1,5 +1,7 @@
 # ADDataSourceReloadable
 
+Associate reloadable view.
+
 ``` swift
 public protocol ADDataSourceReloadable: class 
 ```

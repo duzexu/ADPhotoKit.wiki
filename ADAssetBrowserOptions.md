@@ -1,5 +1,7 @@
 # ADAssetBrowserOptions
 
+Options to control the asset browser condition and ui.
+
 ``` swift
 public struct ADAssetBrowserOptions: OptionSet 
 ```

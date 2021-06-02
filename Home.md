@@ -5,7 +5,7 @@
   - [ADAssetBrowserDataSource](./ADAssetBrowserDataSource):
     The data source of browser controller. It reload the associate reloadable view when selet or deselect asset, browser index change, select order change.
   - [ADAssetListDataSource](./ADAssetListDataSource):
-    The data source of asset controller. It get assets you request and reload the associate reloadable view when assets changed.
+    The data source of asset model controller. It get assets you request and reload the associate reloadable view when assets changed.
   - [ADLocale](./ADLocale):
     Class for language localizable.
   - [ADPhotoKitConfiguration](./ADPhotoKitConfiguration):
@@ -19,22 +19,36 @@
     Model contain asset info.
   - [ADSelectAssetModel](./ADSelectAssetModel):
     Warp of select asset.
-  - [ADAlbumListController](./ADAlbumListController)
-  - [ADAssetBrowserController](./ADAssetBrowserController)
-  - [ADPhotoKitUI](./ADPhotoKitUI)
+  - [ADAlbumListController](./ADAlbumListController):
+    Controller to display albums.
+  - [ADAssetBrowserController](./ADAssetBrowserController):
+    Controller to browser asset in big mode.
+  - [ADPhotoKitUI](./ADPhotoKitUI):
+    Main class of ADPhotoKit UI. It provide methods to show asset picker or asset browser.
   - [ADPhotoKitConfig](./ADPhotoKitConfig):
     Parsing the input config to `ADPhotoKitConfig` and pass through the internal methods.
-  - [ADThumbnailViewController](./ADThumbnailViewController)
-  - [ADBrowserToolBarCell](./ADBrowserToolBarCell)
-  - [ADBrowserToolBarCell.Key](./ADBrowserToolBarCell_Key)
-  - [ADAddPhotoCell](./ADAddPhotoCell)
-  - [ADAddPhotoCell.Key](./ADAddPhotoCell_Key)
-  - [ADAlbumListCell](./ADAlbumListCell)
-  - [ADAlbumListCell.Key](./ADAlbumListCell_Key)
-  - [ADCameraCell](./ADCameraCell)
-  - [ADCameraCell.Key](./ADCameraCell_Key)
-  - [ADThumbnailListCell](./ADThumbnailListCell)
-  - [ADThumbnailListCell.Key](./ADThumbnailListCell_Key)
+  - [ADThumbnailViewController](./ADThumbnailViewController):
+    Controller to display assets in album.
+  - [ADBrowserToolBarCell](./ADBrowserToolBarCell):
+    Select preview view cell in browser controller.
+  - [ADBrowserToolBarCell.Key](./ADBrowserToolBarCell_Key):
+    Key for attribute.
+  - [ADAddPhotoCell](./ADAddPhotoCell):
+    Cell for add asset in thumbnail controller.
+  - [ADAddPhotoCell.Key](./ADAddPhotoCell_Key):
+    Key for attribute.
+  - [ADAlbumListCell](./ADAlbumListCell):
+    Cell for display album in album list controller.
+  - [ADAlbumListCell.Key](./ADAlbumListCell_Key):
+    Key for attribute.
+  - [ADCameraCell](./ADCameraCell):
+    Cell for take asset in thumbnail controller.
+  - [ADCameraCell.Key](./ADCameraCell_Key):
+    Key for attribute.
+  - [ADThumbnailListCell](./ADThumbnailListCell):
+    Cell for display asset in thumbnail controller.
+  - [ADThumbnailListCell.Key](./ADThumbnailListCell_Key):
+    Key for attribute.
   - [ADLocale.LocaleKey](./ADLocale_LocaleKey):
     Key for localizable.
   - [ADPhotoManager.AssetResultType](./ADPhotoManager_AssetResultType):
@@ -43,17 +57,22 @@
     Album type.
   - [ADAssetModel.MediaType](./ADAssetModel_MediaType):
     Type of asset.
-  - [ADImageSource](./ADImageSource)
-  - [ADVideoSource](./ADVideoSource)
-  - [ADAsset](./ADAsset)
-  - [ADPickerStyle](./ADPickerStyle)
+  - [ADImageSource](./ADImageSource):
+    Image asset support browser.
+  - [ADVideoSource](./ADVideoSource):
+    Video asset support browser.
+  - [ADAsset](./ADAsset):
+    Asset support browser.
+  - [ADPickerStyle](./ADPickerStyle):
+    Style to display picker.
   - [ADPhotoSelectParams](./ADPhotoSelectParams):
     Params to control the asset select condition.
   - [ADThumbnailSelectStatus](./ADThumbnailSelectStatus):
     Represent thumbnail cell's select status.
-  - [ADThumbnailListCell.State](./ADThumbnailListCell_State)
-  - [ADThumbnailListCell.Appearance](./ADThumbnailListCell_Appearance)
-  - [ADProgressHUD.HUDStyle](./ADProgressHUD_HUDStyle)
+  - [ADThumbnailListCell.State](./ADThumbnailListCell_State):
+    State of cell.
+  - [ADThumbnailListCell.Appearance](./ADThumbnailListCell_Appearance):
+    Appearance of cell.
   - [ADPhotoKitConfiguration.ThumbnailControllerLayout](./ADPhotoKitConfiguration_ThumbnailControllerLayout):
     Layout to control thumbnail controller collection appearance.
   - [ADAlbumSelectOptions](./ADAlbumSelectOptions):
@@ -62,13 +81,15 @@
     Options to control the asset select condition and ui.
   - [ADAssetBrowserOptions](./ADAssetBrowserOptions):
     Options to control the asset browser condition and ui.
-  - [ADThumbnailParams](./ADThumbnailParams)
+  - [ADThumbnailParams](./ADThumbnailParams):
+    Parsing the input `Set<ADPhotoSelectParams>` to `ADThumbnailParams` and pass through the internal methods.
 
 # Protocols
 
   - [ADDataSourceReloadable](./ADDataSourceReloadable):
     Associate reloadable view.
-  - [ADAssetBrowsable](./ADAssetBrowsable)
+  - [ADAssetBrowsable](./ADAssetBrowsable):
+    Represents an asset source for browser.
   - [ADAlbumListNavBarConfigurable](./ADAlbumListNavBarConfigurable):
     Use to define albumlist controller's navigation bar.
   - [ADAlbumListCellConfigurable](./ADAlbumListCellConfigurable):

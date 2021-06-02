@@ -1,5 +1,7 @@
 # ADCameraCell.Key
 
+Key for attribute.
+
 ``` swift
 public class Key: NSObject 
 ```

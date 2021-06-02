@@ -1,5 +1,7 @@
 # ADAlbumListController
 
+Controller to display albums.
+
 ``` swift
 public class ADAlbumListController: UIViewController 
 ```
@@ -12,11 +14,15 @@ public class ADAlbumListController: UIViewController
 
 ### `tableView`
 
+Use to show albums.
+
 ``` swift
 public var tableView: UITableView!
 ```
 
 ### `dataSource`
+
+Data source contain album models.
 
 ``` swift
 public var dataSource: ADAlbumListDataSource!

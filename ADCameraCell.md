@@ -1,5 +1,7 @@
 # ADCameraCell
 
+Cell for take asset in thumbnail controller.
+
 ``` swift
 public class ADCameraCell: UICollectionViewCell 
 ```
@@ -12,7 +14,13 @@ public class ADCameraCell: UICollectionViewCell
 
 ### `setAttributes(_:)`
 
+You may specify the corner radius, bg color properties for the cell in the attributes dictionary, using the keys found in `ADCameraCell.Key`.
+
 ``` swift
 @objc
     public func setAttributes(_ attrs: [Key : Any]?) 
 ```
+
+#### Parameters
+
+  - attrs: Attributes dictionary.

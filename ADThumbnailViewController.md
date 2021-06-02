@@ -1,5 +1,7 @@
 # ADThumbnailViewController
 
+Controller to display assets in album.
+
 ``` swift
 public class ADThumbnailViewController: UIViewController 
 ```
@@ -12,11 +14,15 @@ public class ADThumbnailViewController: UIViewController
 
 ### `collectionView`
 
+View to display asset.
+
 ``` swift
 public var collectionView: UICollectionView!
 ```
 
 ### `dataSource`
+
+The data source of album assets.
 
 ``` swift
 public var dataSource: ADAssetListDataSource!

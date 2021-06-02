@@ -1,5 +1,7 @@
 # ADThumbnailListCell.Appearance
 
+Appearance of cell.
+
 ``` swift
 public enum Appearance: Hashable 
 ```

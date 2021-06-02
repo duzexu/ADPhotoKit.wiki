@@ -33,7 +33,6 @@
   - [ADPhotoManager.AssetResultType](./ADPhotoManager.AssetResultType)
   - [ADPhotoSelectParams](./ADPhotoSelectParams)
   - [ADPickerStyle](./ADPickerStyle)
-  - [ADProgressHUD.HUDStyle](./ADProgressHUD.HUDStyle)
   - [ADSelectAssetModel](./ADSelectAssetModel)
   - [ADThumbnailListCell](./ADThumbnailListCell)
   - [ADThumbnailListCell.Appearance](./ADThumbnailListCell.Appearance)

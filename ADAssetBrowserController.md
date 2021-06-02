@@ -1,5 +1,7 @@
 # ADAssetBrowserController
 
+Controller to browser asset in big mode.
+
 ``` swift
 public class ADAssetBrowserController: UIViewController 
 ```
@@ -12,7 +14,7 @@ public class ADAssetBrowserController: UIViewController
 
 ### `dataSource`
 
-dataSource
+The data source of browser assets.
 
 ``` swift
 public var dataSource: ADAssetBrowserDataSource!
@@ -20,7 +22,7 @@ public var dataSource: ADAssetBrowserDataSource!
 
 ### `collectionView`
 
-ui
+View to display asset.
 
 ``` swift
 public var collectionView: UICollectionView!
@@ -60,11 +62,15 @@ public override func viewWillDisappear(_ animated: Bool)
 
 ### `didSelectsUpdate()`
 
+Called when return to thumbnail controller. Subclass can override to refresh thumbnail controller.
+
 ``` swift
 open func didSelectsUpdate() 
 ```
 
 ### `finishSelection()`
+
+Called when finish selection. Subclass can override to do something.
 
 ``` swift
 open func finishSelection() 
@@ -72,9 +78,15 @@ open func finishSelection()
 
 ### `canSelectWithCurrentIndex()`
 
+Indicated current asset can select or not. Subclass can override to do something.
+
 ``` swift
 open func canSelectWithCurrentIndex() -> Bool 
 ```
+
+#### Returns
+
+If `true`, means you can select. Otherwise can't.
 
 ### `collectionView(_:layout:minimumInteritemSpacingForSectionAt:)`
 

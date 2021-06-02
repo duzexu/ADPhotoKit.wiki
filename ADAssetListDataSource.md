@@ -1,6 +1,6 @@
 # ADAssetListDataSource
 
-The data source of asset controller. It get assets you request and reload the associate reloadable view when assets changed.
+The data source of asset model controller. It get assets you request and reload the associate reloadable view when assets changed.
 
 ``` swift
 public class ADAssetListDataSource: NSObject 

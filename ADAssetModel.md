@@ -60,6 +60,8 @@ public var selectStatus: ADThumbnailSelectStatus
 
 ### `browseAsset`
 
+ADAssetModel conforms to `ADAssetBrowsable` in ADPhotoKit.
+
 ``` swift
 public var browseAsset: ADAsset 
 ```

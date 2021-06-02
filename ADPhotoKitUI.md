@@ -1,5 +1,7 @@
 # ADPhotoKitUI
 
+Main class of ADPhotoKit UI. It provide methods to show asset picker or asset browser.
+
 ``` swift
 public class ADPhotoKitUI 
 ```
@@ -8,13 +10,23 @@ public class ADPhotoKitUI
 
 ### `Asset`
 
+Warp of select asset.
+
 ``` swift
 public typealias Asset = (asset: PHAsset, image: UIImage?, error: Error?)
 ```
 
+> 
+
+#### Parameters
+
+  - asset: Asset select from system.
+  - image: Image fetch with asset. It's `nil` if `browserOpts` not contain `.fetchImage` or error occur when fetching.
+  - error: Error info when fetch error. It's not `nil` when error occur when fetching.
+
 ### `AssetSelectHandler`
 
-return asset and original image or not
+Return select assets and if original or not.
 
 ``` swift
 public typealias AssetSelectHandler = (([Asset],Bool) -> Void)
@@ -22,7 +34,7 @@ public typealias AssetSelectHandler = (([Asset],Bool) -> Void)
 
 ### `AssetableSelectHandler`
 
-return browsable asset array
+Return browsable asset array.
 
 ``` swift
 public typealias AssetableSelectHandler = (([ADAssetBrowsable]) -> Void)
@@ -30,15 +42,27 @@ public typealias AssetableSelectHandler = (([ADAssetBrowsable]) -> Void)
 
 ### `AssetCancelHandler`
 
-cancel select
+Cancel select.
 
 ``` swift
 public typealias AssetCancelHandler = (() -> Void)
 ```
 
+## Properties
+
+### `config`
+
+Config pass through.
+
+``` swift
+public static var config: ADPhotoKitConfig!
+```
+
 ## Methods
 
 ### `imagePicker(present:style:assets:albumOpts:assetOpts:browserOpts:params:selected:canceled:)`
+
+Show picker to select assets.
 
 ``` swift
 public class func imagePicker(present on: UIViewController,
@@ -52,7 +76,21 @@ public class func imagePicker(present on: UIViewController,
                                     canceled: AssetCancelHandler? = nil) 
 ```
 
+#### Parameters
+
+  - on: The controller to show picker.
+  - style: Style to display picker.
+  - assets: Assets have been selected.
+  - albumOpts: Options to limit album type and order. It is `ADAlbumSelectOptions.default` by default.
+  - assetOpts: Options to control the asset select condition and ui. It is `ADAssetSelectOptions.default` by default.
+  - browserOpts: Options to control browser controller. It is `ADAssetBrowserOptions.default` by default.
+  - params: Params to control the asset select condition.
+  - selected: Called after selection finish.
+  - canceled: Called when cancel select.
+
 ### `assetBrowser(present:assets:index:selects:options:selected:canceled:)`
+
+Show controller to browser and select assets.
 
 ``` swift
 public class func assetBrowser(present on: UIViewController,
@@ -63,3 +101,13 @@ public class func assetBrowser(present on: UIViewController,
                                     selected: @escaping AssetableSelectHandler,
                                     canceled: AssetCancelHandler? = nil) 
 ```
+
+#### Parameters
+
+  - on: The controller to show browser.
+  - assets: Assets to browser.
+  - index: Current browser asset index.
+  - selects: Indexs of assets have been selected.
+  - options: Options to control browser controller. It is `ADAssetBrowserOptions.default` by default.
+  - selected: Called after selection finish.
+  - canceled: Called when cancel select.

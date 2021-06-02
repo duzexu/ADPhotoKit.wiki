@@ -1,5 +1,7 @@
 # ADAssetBrowsable
 
+Represents an asset source for browser.
+
 ``` swift
 public protocol ADAssetBrowsable 
 ```

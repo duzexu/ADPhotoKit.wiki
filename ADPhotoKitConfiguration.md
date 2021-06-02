@@ -101,6 +101,21 @@ public var customProgressBlock: (() -> ADProgressableable)?
 </dd>
 </dl>
 
+### `customAlert`
+
+<dl>
+<dt><code>Module_UI</code></dt>
+<dd>
+
+Custom alert. Default to use alert in framework.
+
+``` swift
+public var customAlert: ADAlertConfigurable.Type?
+```
+
+</dd>
+</dl>
+
 ### `fetchTimeout`
 
 <dl>

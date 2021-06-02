@@ -1,5 +1,7 @@
 # ADAsset
 
+Asset support browser.
+
 ``` swift
 public enum ADAsset: Equatable 
 ```
@@ -12,11 +14,15 @@ public enum ADAsset: Equatable
 
 ### `image`
 
+Image asset source. The associated `ADImageSource` value defines source type.
+
 ``` swift
 case image(ADImageSource)
 ```
 
 ### `video`
+
+Video asset source. The associated `ADVideoSource` value defines source type.
 
 ``` swift
 case video(ADVideoSource)

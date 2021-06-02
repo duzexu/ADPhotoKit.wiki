@@ -1,5 +1,7 @@
 # ADPickerStyle
 
+Style to display picker.
+
 ``` swift
 public enum ADPickerStyle 
 ```

@@ -49,47 +49,47 @@
     Cell for display asset in thumbnail controller.
   - [ADThumbnailListCell.Key](./ADThumbnailListCell_Key):
     Key for attribute.
-  - [ADLocale.LocaleKey](./ADLocale_LocaleKey):
-    Key for localizable.
-  - [ADPhotoManager.AssetResultType](./ADPhotoManager_AssetResultType):
-    Type of fetch result.
-  - [ADAlbumType](./ADAlbumType):
-    Album type.
-  - [ADAssetModel.MediaType](./ADAssetModel_MediaType):
-    Type of asset.
   - [ADImageSource](./ADImageSource):
     Image asset support browser.
   - [ADVideoSource](./ADVideoSource):
     Video asset support browser.
   - [ADAsset](./ADAsset):
     Asset support browser.
-  - [ADPickerStyle](./ADPickerStyle):
-    Style to display picker.
+  - [ADLocale.LocaleKey](./ADLocale_LocaleKey):
+    Key for localizable.
   - [ADPhotoSelectParams](./ADPhotoSelectParams):
     Params to control the asset select condition.
   - [ADThumbnailSelectStatus](./ADThumbnailSelectStatus):
     Represent thumbnail cell's select status.
+  - [ADPhotoManager.AssetResultType](./ADPhotoManager_AssetResultType):
+    Type of fetch result.
+  - [ADAlbumType](./ADAlbumType):
+    Album type.
+  - [ADAssetModel.MediaType](./ADAssetModel_MediaType):
+    Type of asset.
+  - [ADPickerStyle](./ADPickerStyle):
+    Style to display picker.
   - [ADThumbnailListCell.State](./ADThumbnailListCell_State):
     State of cell.
   - [ADThumbnailListCell.Appearance](./ADThumbnailListCell_Appearance):
     Appearance of cell.
-  - [ADPhotoKitConfiguration.ThumbnailControllerLayout](./ADPhotoKitConfiguration_ThumbnailControllerLayout):
-    Layout to control thumbnail controller collection appearance.
   - [ADAlbumSelectOptions](./ADAlbumSelectOptions):
     Options to set the album type and order.
   - [ADAssetSelectOptions](./ADAssetSelectOptions):
     Options to control the asset select condition and ui.
   - [ADAssetBrowserOptions](./ADAssetBrowserOptions):
     Options to control the asset browser condition and ui.
+  - [ADPhotoKitConfiguration.ThumbnailControllerLayout](./ADPhotoKitConfiguration_ThumbnailControllerLayout):
+    Layout to control thumbnail controller collection appearance.
   - [ADThumbnailParams](./ADThumbnailParams):
     Parsing the input `Set<ADPhotoSelectParams>` to `ADThumbnailParams` and pass through the internal methods.
 
 # Protocols
 
-  - [ADDataSourceReloadable](./ADDataSourceReloadable):
-    Associate reloadable view.
   - [ADAssetBrowsable](./ADAssetBrowsable):
     Represents an asset source for browser.
+  - [ADDataSourceReloadable](./ADDataSourceReloadable):
+    Associate reloadable view.
   - [ADAlbumListNavBarConfigurable](./ADAlbumListNavBarConfigurable):
     Use to define albumlist controller's navigation bar.
   - [ADAlbumListCellConfigurable](./ADAlbumListCellConfigurable):

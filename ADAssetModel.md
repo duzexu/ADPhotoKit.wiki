@@ -26,6 +26,14 @@ public init(asset: PHAsset)
 
 ## Properties
 
+### `browseAsset`
+
+ADAssetModel conforms to `ADAssetBrowsable` in ADPhotoKit.
+
+``` swift
+public var browseAsset: ADAsset 
+```
+
 ### `identifier`
 
 An identifier which persistently identifies the object on a given device.
@@ -56,14 +64,6 @@ Asset's select status.
 
 ``` swift
 public var selectStatus: ADThumbnailSelectStatus 
-```
-
-### `browseAsset`
-
-ADAssetModel conforms to `ADAssetBrowsable` in ADPhotoKit.
-
-``` swift
-public var browseAsset: ADAsset 
 ```
 
 ## Operators

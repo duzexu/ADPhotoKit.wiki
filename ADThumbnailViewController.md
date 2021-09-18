@@ -28,6 +28,14 @@ The data source of album assets.
 public var dataSource: ADAssetListDataSource!
 ```
 
+### `selectAlbumBlock`
+
+Return back to `albumListController` when ADPickerStyle is `normal`
+
+``` swift
+public var selectAlbumBlock: (([ADSelectAssetModel]) -> Void)?
+```
+
 ### `preferredStatusBarStyle`
 
 ``` swift

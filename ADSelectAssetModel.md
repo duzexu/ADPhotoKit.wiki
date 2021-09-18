@@ -50,6 +50,21 @@ Index of asset in select array.
 public var index: Int?
 ```
 
+### `imageEditInfo`
+
+<dl>
+<dt><code>Module_ImageEdit</code></dt>
+<dd>
+
+Image edited info.
+
+``` swift
+public var imageEditInfo: ADImageEditInfo?
+```
+
+</dd>
+</dl>
+
 ## Operators
 
 ### `==`

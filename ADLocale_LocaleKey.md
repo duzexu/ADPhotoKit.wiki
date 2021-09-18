@@ -217,10 +217,34 @@ case saveVideoError
 
 ### `exceededMaxSelectCount`
 
-Max select count:​ %ld (最多只能选择%ld张图片)
+Max select count:​ %ld (最多只能选择%ld个)
 
 ``` swift
 case exceededMaxSelectCount
+```
+
+### `imageNotSelectable`
+
+Cannot select image (不能选择图片)
+
+``` swift
+case imageNotSelectable
+```
+
+### `videoNotSelectable`
+
+Cannot select video (不能选择视频)
+
+``` swift
+case videoNotSelectable
+```
+
+### `exceededMaxImageSelectCount`
+
+Max count for image selection:​ %ld (最多只能选择%ld张图片)
+
+``` swift
+case exceededMaxImageSelectCount
 ```
 
 ### `exceededMaxVideoSelectCount`
@@ -433,12 +457,20 @@ Unable to access all photos, go to settings (无法访问所有照片，前往�
 case unableToAccessAllPhotos
 ```
 
-### `textStickerRemoveTips`
+### `textStickerReleaseToDelete`
+
+Release to delete (松手即可删除)
+
+``` swift
+case textStickerReleaseToDelete
+```
+
+### `textStickerDeleteTips`
 
 Drag here to remove (拖到此处删除)
 
 ``` swift
-case textStickerRemoveTips
+case textStickerDeleteTips
 ```
 
 ## Properties

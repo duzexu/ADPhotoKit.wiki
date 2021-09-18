@@ -13,3 +13,16 @@ public protocol ADAssetBrowsable
 ``` swift
 var browseAsset: ADAsset 
 ```
+
+### imageEditInfo
+
+<dl>
+<dt><code>Module_ImageEdit</code></dt>
+<dd>
+
+``` swift
+var imageEditInfo: ADImageEditInfo? 
+```
+
+</dd>
+</dl>

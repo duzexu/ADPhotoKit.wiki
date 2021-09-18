@@ -3,12 +3,12 @@
 Associate reloadable view.
 
 ``` swift
-public protocol ADDataSourceReloadable: class 
+public protocol ADDataSourceReloadable: AnyObject 
 ```
 
 ## Inheritance
 
-`class`
+`AnyObject`
 
 ## Requirements
 

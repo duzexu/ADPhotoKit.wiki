@@ -50,6 +50,21 @@ Asset associte with model.
 public let asset: PHAsset
 ```
 
+### `imageEditInfo`
+
+<dl>
+<dt><code>Module_ImageEdit</code></dt>
+<dd>
+
+The image edit info. If not 'nil', indicate asset have been edited.
+
+``` swift
+public var imageEditInfo: ADImageEditInfo?
+```
+
+</dd>
+</dl>
+
 ### `type`
 
 Media type of asset.

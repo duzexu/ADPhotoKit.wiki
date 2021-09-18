@@ -12,23 +12,23 @@ public class ADAssetBrowserDataSource: NSObject
 
 ## Initializers
 
-### `init(options:list:index:selects:)`
+### `init(options:list:selects:index:)`
 
 Create data source with browser data, options and select info.
 
 ``` swift
 public init(options: ADAssetBrowserOptions,
                 list: [ADAssetBrowsable],
-                index: Int = 0,
-                selects: [Int] = []) 
+                selects: [ADAssetBrowsable],
+                index: Int?) 
 ```
 
 #### Parameters
 
   - options: Options to control browser controller. It is `ADAssetBrowserOptions.default` by default.
   - list: Asset array to browser.
-  - index: Current asset index in `list`.
-  - selects: Assets selected.
+  - selects: Assets have been selected.
+  - index: Default asset index in `list`. If `nil`, it will be set first select asset index in `list` or set 0 when select count is 0.
 
 ## Properties
 
@@ -61,7 +61,7 @@ public let options: ADAssetBrowserOptions
 Assets to browser.
 
 ``` swift
-public let list: [ADAssetBrowsable]
+public var list: [ADAssetBrowsable]
 ```
 
 ### `selects`
@@ -77,15 +77,15 @@ public var selects: [ADAssetBrowsable] = []
 Select asset's index.
 
 ``` swift
-public var selectIndexs: [Int] = []
+public var selectIndexs: [Int?] = []
 ```
 
 ### `current`
 
-Current browser asset.
+Current browser asset. Will be `nil` if select asset is not in `list`.
 
 ``` swift
-public var current: ADAssetBrowsable 
+public var current: ADAssetBrowsable? 
 ```
 
 ### `index`
@@ -123,6 +123,14 @@ Called when selet or deselect asset.
 public var selectAssetChanged: ((Int)->Void)?
 ```
 
+### `selectAssetExistOrNot`
+
+Called whether selet asset is in `list` or not.
+
+``` swift
+public var selectAssetExistOrNot: ((Bool) -> Void)?
+```
+
 ## Methods
 
 ### `didIndexChange(_:)`
@@ -130,7 +138,7 @@ public var selectAssetChanged: ((Int)->Void)?
 Change current browser index.
 
 ``` swift
-public func didIndexChange(_ idx: Int) 
+public func didIndexChange(_ idx: Int?) 
 ```
 
 #### Parameters

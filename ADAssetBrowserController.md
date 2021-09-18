@@ -76,6 +76,21 @@ Called when finish selection. Subclass can override to do something.
 open func finishSelection() 
 ```
 
+### `didImageEditInfoUpdate(_:)`
+
+<dl>
+<dt><code>Module_ImageEdit</code></dt>
+<dd>
+
+Called when image edit finished.
+
+``` swift
+open func didImageEditInfoUpdate(_ info: ADImageEditInfo) 
+```
+
+</dd>
+</dl>
+
 ### `canSelectWithCurrentIndex()`
 
 Indicated current asset can select or not. Subclass can override to do something.

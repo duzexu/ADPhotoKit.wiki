@@ -30,7 +30,7 @@ public static let indexColor
 
 ### `indexBgColor`
 
-UIColor, default UIColor(hex:​ 0x50A938)
+UIColor, default UIColor(hex:​ 0x10C060)
 
 ``` swift
 public static let indexBgColor 

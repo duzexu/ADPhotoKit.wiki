@@ -12,14 +12,14 @@ public class ADAssetListDataSource: NSObject
 
 ## Initializers
 
-### `init(reloadable:album:select:albumOpts:assetOpts:)`
+### `init(reloadable:album:selects:albumOpts:assetOpts:)`
 
 Create data source with associate reloadable view, album model, select assets and options.
 
 ``` swift
 public init(reloadable: ADDataSourceReloadable,
                 album: ADAlbumModel,
-                select: [PHAsset],
+                selects: [PHAsset],
                 albumOpts: ADAlbumSelectOptions,
                 assetOpts: ADAssetSelectOptions) 
 ```
@@ -28,7 +28,27 @@ public init(reloadable: ADDataSourceReloadable,
 
   - reloadable: Associate reloadable view.
   - album: Album to get assets.
-  - select: Selected assets.
+  - selects: Selected assets.
+  - albumOpts: Options to limit album type and order. It is `ADAlbumSelectOptions.default` by default.
+  - assetOpts: Options to control the asset select condition and ui. It is `ADAssetSelectOptions.default` by default.
+
+### `init(reloadable:album:selects:albumOpts:assetOpts:)`
+
+Create data source with associate reloadable view, album model, select assets and options.
+
+``` swift
+public init(reloadable: ADDataSourceReloadable,
+                album: ADAlbumModel,
+                selects: [ADSelectAssetModel],
+                albumOpts: ADAlbumSelectOptions,
+                assetOpts: ADAssetSelectOptions) 
+```
+
+#### Parameters
+
+  - reloadable: Associate reloadable view.
+  - album: Album to get assets.
+  - selects: Selected asset models.
   - albumOpts: Options to limit album type and order. It is `ADAlbumSelectOptions.default` by default.
   - assetOpts: Options to control the asset select condition and ui. It is `ADAssetSelectOptions.default` by default.
 

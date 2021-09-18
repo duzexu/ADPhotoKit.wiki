@@ -24,7 +24,6 @@
   - [ADCameraCell](./ADCameraCell)
   - [ADCameraCell.Key](./ADCameraCell.Key)
   - [ADClipInfo](./ADClipInfo)
-  - [ADImageEditConfigurable](./ADImageEditConfigurable)
   - [ADImageEditInfo](./ADImageEditInfo)
   - [ADImageEditTools](./ADImageEditTools)
   - [ADImageSource](./ADImageSource)

@@ -49,10 +49,12 @@
     Cell for display asset in thumbnail controller.
   - [ADThumbnailListCell.Key](./ADThumbnailListCell_Key):
     Key for attribute.
-  - [ADImageEditConfigurable](./ADImageEditConfigurable)
-  - [ADStickerInteractView](./ADStickerInteractView)
-  - [ADStickerContentView](./ADStickerContentView)
-  - [ADImageStickerContentView](./ADImageStickerContentView)
+  - [ADStickerInteractView](./ADStickerInteractView):
+    Shared view that you can add sticker to.
+  - [ADStickerContentView](./ADStickerContentView):
+    Sticker base content view that you can add to `ADStickerInteractView`.
+  - [ADImageStickerContentView](./ADImageStickerContentView):
+    Subclass of `ADStickerContentView`, Used to display image sticker.
   - [ADLocale.LocaleKey](./ADLocale_LocaleKey):
     Key for localizable.
   - [ADImageSource](./ADImageSource):
@@ -109,8 +111,10 @@
     Image edit info.
   - [ADImageStickerDataSource](./ADImageStickerDataSource):
     System image sticker select controller datasource.
-  - [ADImageStickerDataSource.StickerItem](./ADImageStickerDataSource_StickerItem)
-  - [ADImageStickerDataSource.StickerSection](./ADImageStickerDataSource_StickerSection)
+  - [ADImageStickerDataSource.StickerItem](./ADImageStickerDataSource_StickerItem):
+    Sticker item
+  - [ADImageStickerDataSource.StickerSection](./ADImageStickerDataSource_StickerSection):
+    Sticker section
 
 # Protocols
 

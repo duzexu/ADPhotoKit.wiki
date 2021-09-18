@@ -1,5 +1,7 @@
 # ADImageStickerDataSource.StickerItem
 
+Sticker item
+
 ``` swift
 public struct StickerItem 
 ```

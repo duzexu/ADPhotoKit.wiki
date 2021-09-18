@@ -1,5 +1,7 @@
 # ADStickerInteractView
 
+Shared view that you can add sticker to.
+
 ``` swift
 public class ADStickerInteractView: UIView, ADToolInteractable 
 ```
@@ -36,6 +38,8 @@ public var clipingScreenInfo: ADClipingInfo? = nil
 
 ### `share`
 
+Get shared sticker interact view.
+
 ``` swift
 public static var share 
 ```
@@ -66,20 +70,38 @@ public func willBeginRenderImage()
 public func didEndRenderImage() 
 ```
 
-### `clear()`
-
-``` swift
-public func clear() 
-```
-
 ### `addContent(_:)`
+
+Add sticker content to shared view.
 
 ``` swift
 public func addContent(_ view: ADStickerContentView) 
 ```
 
+#### Parameters
+
+  - view: Sticker content.
+
 ### `appendContent(_:)`
+
+Add sticker content to shared view.
 
 ``` swift
 public func appendContent(_ view: ADStickerContentView) 
+```
+
+> 
+
+> 
+
+#### Parameters
+
+  - view: Sticker content
+
+### `clear()`
+
+Clear all content in shared view.
+
+``` swift
+public func clear() 
 ```

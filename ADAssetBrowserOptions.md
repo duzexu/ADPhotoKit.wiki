@@ -34,12 +34,14 @@ Allow select full image.
 public static let selectOriginal 
 ```
 
-### `selectBrowser`
+Identify whether the user selects the original image. If contains `fetchImage`, will fetch orginal image, otherwise return the screen-fit-size image.
+
+### `selectThumbnil`
 
 Display the selected photos at the bottom of the browse large photos interface.
 
 ``` swift
-public static let selectBrowser 
+public static let selectThumbnil 
 ```
 
 ### `selectIndex`
@@ -60,6 +62,8 @@ public static let fetchImage
 
 ### `` `default` ``
 
+Default options.
+
 ``` swift
-public static let `default`: ADAssetBrowserOptions = [.selectOriginal, .selectBrowser, .selectIndex, .fetchImage]
+public static let `default`: ADAssetBrowserOptions = [.selectOriginal, .selectThumbnil, .selectIndex, .fetchImage]
 ```

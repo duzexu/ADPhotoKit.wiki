@@ -13,7 +13,7 @@ public protocol ADThumbnailCellConfigurable
 Thumbnail cell select status.
 
 ``` swift
-var selectStatus: ADThumbnailSelectStatus 
+var selectStatus: ADAssetModel.SelectStatus 
 ```
 
 ### assetModel

@@ -17,7 +17,7 @@ public class ADThumbnailListCell: UICollectionViewCell
 Thumbnail cell select status.
 
 ``` swift
-public var selectStatus: ADThumbnailSelectStatus 
+public var selectStatus: ADAssetModel.SelectStatus 
 ```
 
 ### `selectAction`

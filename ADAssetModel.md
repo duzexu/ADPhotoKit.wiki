@@ -78,7 +78,7 @@ public var type: MediaType = .unknown
 Asset's select status.
 
 ``` swift
-public var selectStatus: ADThumbnailSelectStatus 
+public var selectStatus: SelectStatus 
 ```
 
 ## Operators

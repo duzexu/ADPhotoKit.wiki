@@ -1,6 +1,6 @@
 # ADClipingInfo
 
-Warp of interaction view clip info.
+Wrap of interaction view clip info.
 
 ``` swift
 public typealias ADClipingInfo = (screen: CGRect, clip: CGRect, rotate: ADRotation, scale: CGFloat)

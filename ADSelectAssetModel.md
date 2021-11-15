@@ -1,6 +1,6 @@
 # ADSelectAssetModel
 
-Warp of select asset.
+Wrap of select asset.
 
 ``` swift
 public class ADSelectAssetModel: Equatable 
@@ -14,7 +14,7 @@ public class ADSelectAssetModel: Equatable
 
 ### `init(asset:)`
 
-Create warp model with asset.
+Create wrap model with asset.
 
 ``` swift
 public init(asset: PHAsset) 
@@ -22,7 +22,7 @@ public init(asset: PHAsset)
 
 #### Parameters
 
-  - asset: Asset to warp.
+  - asset: Asset to wrap.
 
 ## Properties
 
@@ -36,7 +36,7 @@ public let identifier: String
 
 ### `asset`
 
-Asset warp by model.
+Asset wrap by model.
 
 ``` swift
 public let asset: PHAsset
@@ -44,7 +44,7 @@ public let asset: PHAsset
 
 ### `index`
 
-Index of asset in select array.
+Index of asset in specified album list array. May be `nil` if album don't contain this asset.
 
 ``` swift
 public var index: Int?

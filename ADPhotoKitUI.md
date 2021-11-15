@@ -10,7 +10,7 @@ public class ADPhotoKitUI
 
 ### `Asset`
 
-Warp of select asset.
+Wrap of select asset.
 
 ``` swift
 public typealias Asset = (asset: PHAsset, result: ADAssetResult?, error: Error?)
@@ -60,14 +60,14 @@ public static var config: ADPhotoKitConfig!
 
 ## Methods
 
-### `imagePicker(present:style:assets:albumOpts:assetOpts:browserOpts:params:selected:canceled:)`
+### `imagePicker(present:style:models:albumOpts:assetOpts:browserOpts:params:selected:canceled:)`
 
-Show picker to select assets.
+Show picker with select assets.
 
 ``` swift
 public class func imagePicker(present on: UIViewController,
                                     style: ADPickerStyle = .normal,
-                                    assets: [PHAsset] = [],
+                                    models: [ADSelectAssetModel] = [],
                                     albumOpts: ADAlbumSelectOptions = .default,
                                     assetOpts: ADAssetSelectOptions = .default,
                                     browserOpts: ADAssetBrowserOptions = .default,
@@ -80,35 +80,7 @@ public class func imagePicker(present on: UIViewController,
 
   - on: The controller to show picker.
   - style: Style to display picker.
-  - assets: Assets have been selected.
-  - albumOpts: Options to limit album type and order. It is `ADAlbumSelectOptions.default` by default.
-  - assetOpts: Options to control the asset select condition and ui. It is `ADAssetSelectOptions.default` by default.
-  - browserOpts: Options to control browser controller. It is `ADAssetBrowserOptions.default` by default.
-  - params: Params to control the asset select condition.
-  - selected: Called after selection finish.
-  - canceled: Called when cancel select.
-
-### `imagePicker(present:style:assets:albumOpts:assetOpts:browserOpts:params:selected:canceled:)`
-
-Show picker to select assets.
-
-``` swift
-public class func imagePicker(present on: UIViewController,
-                                    style: ADPickerStyle = .normal,
-                                    assets: [ADSelectAssetModel] = [],
-                                    albumOpts: ADAlbumSelectOptions = .default,
-                                    assetOpts: ADAssetSelectOptions = .default,
-                                    browserOpts: ADAssetBrowserOptions = .default,
-                                    params: Set<ADPhotoSelectParams> = [],
-                                    selected: @escaping AssetSelectHandler,
-                                    canceled: AssetCancelHandler? = nil) 
-```
-
-#### Parameters
-
-  - on: The controller to show picker.
-  - style: Style to display picker.
-  - assets: Asset models have been selected.
+  - models: Asset models have been selected.
   - albumOpts: Options to limit album type and order. It is `ADAlbumSelectOptions.default` by default.
   - assetOpts: Options to control the asset select condition and ui. It is `ADAssetSelectOptions.default` by default.
   - browserOpts: Options to control browser controller. It is `ADAssetBrowserOptions.default` by default.

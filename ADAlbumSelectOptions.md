@@ -52,6 +52,8 @@ public static let allowVideo
 
 ### `` `default` ``
 
+Default options.
+
 ``` swift
 public static let `default`: ADAlbumSelectOptions = [.allowImage, .allowVideo]
 ```

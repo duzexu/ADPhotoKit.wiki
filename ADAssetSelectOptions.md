@@ -119,22 +119,24 @@ public static let allowBrowser
 
 ### `thumbnailToolBar`
 
-Allow toolbar in thumbnail controller
+Allow toolbar in thumbnail controller.
 
 ``` swift
 public static let thumbnailToolBar 
 ```
 
-### `selectOriginal`
-
-Allow select full image.
-
-``` swift
-public static let selectOriginal 
-```
-
 ### `` `default` ``
 
+Default options.
+
 ``` swift
-public static let `default`: ADAssetSelectOptions = [.mixSelect,.selectOriginal,.slideSelect,.autoScroll,allowTakePhotoAsset,.thumbnailToolBar,.allowBrowser]
+public static let `default`: ADAssetSelectOptions = [.mixSelect,.slideSelect,.autoScroll,.allowTakePhotoAsset,.thumbnailToolBar,.allowBrowser]
+```
+
+### `exclusive`
+
+Options do not allow mix select.
+
+``` swift
+public static let exclusive: ADAssetSelectOptions = [.slideSelect,.autoScroll,.allowTakePhotoAsset,.thumbnailToolBar,.allowBrowser]
 ```

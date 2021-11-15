@@ -29,5 +29,5 @@ public let browserOpts: ADAssetBrowserOptions
 ### `params`
 
 ``` swift
-public let params: ADThumbnailParams
+public let params: ADConstraintParams
 ```

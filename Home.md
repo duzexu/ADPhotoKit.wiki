@@ -18,7 +18,7 @@
   - [ADAssetModel](./ADAssetModel):
     Model contain asset info.
   - [ADSelectAssetModel](./ADSelectAssetModel):
-    Warp of select asset.
+    Wrap of select asset.
   - [ADAlbumListController](./ADAlbumListController):
     Controller to display albums.
   - [ADAssetBrowserController](./ADAssetBrowserController):
@@ -49,6 +49,8 @@
     Cell for display asset in thumbnail controller.
   - [ADThumbnailListCell.Key](./ADThumbnailListCell_Key):
     Key for attribute.
+  - [ADImageEditController](./ADImageEditController):
+    Controller to edit image.
   - [ADStickerInteractView](./ADStickerInteractView):
     Shared view that you can add sticker to.
   - [ADStickerContentView](./ADStickerContentView):
@@ -65,14 +67,14 @@
     Asset support browser.
   - [ADPhotoSelectParams](./ADPhotoSelectParams):
     Params to control the asset select condition.
-  - [ADThumbnailSelectStatus](./ADThumbnailSelectStatus):
-    Represent thumbnail cell's select status.
   - [ADPhotoManager.AssetResultType](./ADPhotoManager_AssetResultType):
     Type of fetch result.
   - [ADAlbumType](./ADAlbumType):
     Album type.
   - [ADAssetModel.MediaType](./ADAssetModel_MediaType):
     Type of asset.
+  - [ADAssetModel.SelectStatus](./ADAssetModel_SelectStatus):
+    Represent asset select status.
   - [ADPickerStyle](./ADPickerStyle):
     Style to display picker.
   - [ADThumbnailListCell.State](./ADThumbnailListCell_State):
@@ -99,8 +101,8 @@
     Options to control the asset browser condition and ui.
   - [ADAssetResult](./ADAssetResult):
     Asset fetch result.
-  - [ADThumbnailParams](./ADThumbnailParams):
-    Parsing the input `Set<ADPhotoSelectParams>` to `ADThumbnailParams` and pass through the internal methods.
+  - [ADConstraintParams](./ADConstraintParams):
+    Parsing the input `Set<ADPhotoSelectParams>` to `ADConstraintParams` and pass through the internal methods.
   - [ADClipInfo](./ADClipInfo):
     Image clip info.
   - [ADTextSticker](./ADTextSticker):
@@ -194,7 +196,7 @@
   - [ADProgressHUDable](./ADProgressHUDable):
     View showed when load albums and assets or request images from assets.
   - [ADClipingInfo](./ADClipingInfo):
-    Warp of interaction view clip info.
+    Wrap of interaction view clip info.
   - [ADImageStickerSelectable](./ADImageStickerSelectable):
     Image sticker select controller.
   - [ADTextStickerColor](./ADTextStickerColor):
